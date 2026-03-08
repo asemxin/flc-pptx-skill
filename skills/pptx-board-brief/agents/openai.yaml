@@ -1,0 +1,7 @@
+﻿interface:
+  display_name: "PPTX Brief Builder"
+  short_description: "Build staged PPTX briefs from source material and template libraries."
+  default_prompt: "Use $pptx-board-brief to turn my source material into a staged PPTX brief. First ask who the reporting audience is if I did not specify it, then propose the outline, slide details, template mapping, generation, and cleanup."
+
+policy:
+  allow_implicit_invocation: true
